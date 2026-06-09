@@ -3,21 +3,21 @@
 @tailwind utilities;
 
 :root {
-  --background: 210 33% 98%;
-  --foreground: 222 47% 11%;
-  --card: 0 0% 100%;
-  --card-foreground: 222 47% 11%;
-  --primary: 188 94% 27%;
-  --primary-foreground: 0 0% 100%;
-  --secondary: 210 30% 93%;
-  --secondary-foreground: 222 47% 11%;
-  --muted: 210 30% 94%;
-  --muted-foreground: 215 16% 43%;
-  --accent: 42 78% 88%;
-  --accent-foreground: 222 47% 11%;
-  --border: 214 24% 87%;
-  --input: 214 24% 87%;
-  --ring: 188 94% 27%;
+  --background: 240 9% 7%;
+  --foreground: 210 40% 96%;
+  --card: 240 12% 12%;
+  --card-foreground: 210 40% 96%;
+  --primary: 187 92% 54%;
+  --primary-foreground: 222 47% 11%;
+  --secondary: 240 10% 17%;
+  --secondary-foreground: 210 40% 96%;
+  --muted: 240 10% 17%;
+  --muted-foreground: 215 20% 65%;
+  --accent: 239 84% 67%;
+  --accent-foreground: 210 40% 96%;
+  --border: 240 6% 19%;
+  --input: 240 6% 19%;
+  --ring: 187 92% 54%;
 }
 
 * {
@@ -28,10 +28,36 @@ body {
   min-height: 100vh;
   background: hsl(var(--background));
   color: hsl(var(--foreground));
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
 }
 
 button,
 input,
 textarea {
   font: inherit;
+}
+
+::selection {
+  background: rgba(34, 211, 238, 0.25);
+  color: #f8fafc;
+}
+
+::-webkit-scrollbar {
+  height: 10px;
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f0f12;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border: 2px solid #0f0f12;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
 }
